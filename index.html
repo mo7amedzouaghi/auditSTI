@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit STI — conformité du code à l'annexe officielle</title>
+<meta name="description" content="Outil gratuit pour auditer du code HTML, CSS, JS, PHP et SQL par rapport à l'annexe du programme STI : éléments hors annexe, niveau, alternatives, export PDF.">
+<style>
+:root{--marine:#0D2B6B;--or:#F5B800;--fond:#F3F6FA;--n2:#1E7B3C;--n3:#1D4ED8;--n4:#5B2C9F;--texte:#1B2433;--gris:#5B6678;--bord:#D5DCE8}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.55 "Segoe UI",Inter,Arial,sans-serif}
+header{background:var(--marine);color:#fff;border-bottom:5px solid var(--or);padding:46px 20px 40px;text-align:center}
+.logo{display:inline-block;background:var(--or);color:var(--marine);font:700 18px Consolas,monospace;padding:8px 12px;border-radius:8px;margin-bottom:14px}
+h1{margin:0 0 8px;font-size:38px;letter-spacing:.3px}header p{margin:0 auto;max-width:720px;opacity:.92;font-size:18px}
+.dl{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:10px;padding:14px 24px;border:2px solid var(--or)}
+.btn.p{background:var(--or);color:var(--marine)}.btn.s{color:#fff}.btn:hover{filter:brightness(1.08)}
+.note{font-size:13px;opacity:.8;margin-top:12px}
+main{max-width:1000px;margin:0 auto;padding:30px 20px 10px}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.carte{background:#fff;border:1px solid var(--bord);border-top:5px solid var(--c,var(--marine));border-radius:10px;padding:16px 18px}
+.carte h3{margin:0 0 6px;color:var(--c,var(--marine))}.carte p{margin:0;color:var(--gris);font-size:15px}
+h2{color:var(--marine);margin:34px 0 12px}
+ol{padding-left:22px}li{margin:6px 0}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}th{background:var(--marine);color:#fff;text-align:left;padding:8px}td{border:1px solid var(--bord);padding:8px;vertical-align:top}
+code{background:#fff;border:1px solid var(--bord);border-radius:4px;padding:0 5px;font-family:Consolas,monospace;font-size:13px}
+.badge{display:inline-block;color:#fff;font-size:12px;font-weight:700;border-radius:10px;padding:1px 9px}
+footer{text-align:center;color:var(--gris);font-size:14px;padding:28px 20px 36px}
+</style>
+</head>
+<body>
+<header>
+  <span class="logo">STI &lt;/&gt;</span>
+  <h1>Audit STI</h1>
+  <p>Audite du code HTML, CSS, JavaScript, PHP et SQL par rapport à l'annexe officielle du programme STI — par niveau, avec alternatives conformes et export PDF.</p>
+  <div class="dl">
+    <a class="btn p" href="https://github.com/mo7amedzouaghi/auditSTI/releases/latest/download/AuditSTI-installateur.exe">⬇ Installateur Windows</a>
+    <a class="btn s" href="https://github.com/mo7amedzouaghi/auditSTI/releases/latest/download/AuditSTI-portable.exe">⬇ Version portable (clé USB)</a>
+  </div>
+  <div class="note">Windows 64 bits · gratuit · fonctionne hors connexion · <a style="color:#fff" href="https://github.com/mo7amedzouaghi/auditSTI/releases/latest">toutes les versions</a></div>
+</header>
+<main>
+  <div class="grille">
+    <div class="carte" style="--c:var(--n2)"><h3>Hors annexe</h3><p>Repère les balises, propriétés, sélecteurs, fonctions, méthodes et événements absents de l'annexe, avec l'alternative conforme quand elle existe.</p></div>
+    <div class="carte" style="--c:var(--n3)"><h3>Par niveau</h3><p>Signale ce qui existe dans l'annexe mais pas pour le niveau audité (2ème, 3ème, 4ème) et indique le niveau où c'est autorisé.</p></div>
+    <div class="carte" style="--c:var(--n4)"><h3>Rapport PDF</h3><p>Fiche d'audit (référence, date, niveau, fichiers, auditeur) suivie du tableau, prête à être archivée ou transmise.</p></div>
+  </div>
+
+  <h2>Utilisation</h2>
+  <ol>
+    <li>Choisir le niveau audité, puis renseigner l'établissement, l'auditeur et l'objet.</li>
+    <li>Glisser un dossier ou des fichiers <code>.html</code> <code>.php</code> <code>.css</code> <code>.js</code> <code>.sql</code>.</li>
+    <li>Lire le tableau, filtrer par langage ou par constat, puis <b>Exporter en PDF</b>.</li>
+  </ol>
+
+  <h2>Exemple de constats</h2>
+  <table>
+    <thead><tr><th>Erreur à signaler</th><th>Alternative conforme / niveau</th></tr></thead>
+    <tbody>
+      <tr><td><span class="badge" style="background:#C0392B">Hors annexe</span> La balise <code>&lt;button&gt;</code> n'est pas conforme à l'annexe.</td><td><code>&lt;input type="button" onclick="verifier()"&gt;</code></td></tr>
+      <tr><td><span class="badge" style="background:#D35400">Niveau 3ème</span> La balise <code>&lt;header&gt;</code> existe dans l'annexe mais pas pour ce niveau (audit en 2ème année).</td><td><span class="badge" style="background:#1D4ED8">Niveau 3ème</span> Conforme à partir de la 3ème année.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mise à jour de l'annexe</h2>
+  <p>Menu <b>Mise à jour</b> : l'annexe peut être mise à jour depuis le Guide du Programme STI (GitHub) ou depuis un fichier <code>data.js</code>, sans réinstaller l'application.</p>
+</main>
+<footer>Édité par <b>Zouaghi Mohamed</b>, professeur d'informatique — Lycée Oued Ellil · <a href="https://github.com/mo7amedzouaghi/auditSTI">Code source</a></footer>
+</body>
+</html>

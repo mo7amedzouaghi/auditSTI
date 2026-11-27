@@ -8,7 +8,7 @@ Audit de conformité du code (HTML · CSS · JS · PHP · BD) à l'annexe offici
 - Menu **Mise à jour** : met à jour l'annexe depuis le Guide STI (GitHub) ou depuis un `data.js`.
 
 ## Installer
-Télécharger dans **Releases** : `AuditSTI-installateur-x.y.z.exe` (installation) ou `AuditSTI-portable-x.y.z.exe` (clé USB).
+Télécharger dans **Releases** : `AuditSTI-installateur.exe` (installation) ou `AuditSTI-portable.exe` (clé USB).
 
 ## Mettre à jour l'annexe
 Après modification de l'annexe dans `guideSTI` (`python3 build.py`), ouvrir Audit STI → menu *Mise à jour* → *depuis GitHub*.
@@ -17,3 +17,5 @@ Les règles fines (valeurs CSS, types d'`input`, propriétés `style` JS) sont d
 
 ## Construire
 `npm install` puis `npm run dist` (ou pousser un tag `v*` : GitHub Actions publie les .exe).
+
+Site : https://mo7amedzouaghi.github.io/auditSTI/

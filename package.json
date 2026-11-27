@@ -39,7 +39,7 @@
       ]
     },
     "portable": {
-      "artifactName": "AuditSTI-portable-${version}.exe"
+      "artifactName": "AuditSTI-portable.exe"
     },
     "copyright": "Édité par Zouaghi Mohamed, professeur — Lycée Oued Ellil",
     "directories": {
@@ -53,7 +53,7 @@
       "createStartMenuShortcut": true,
       "shortcutName": "Audit STI",
       "language": "1036",
-      "artifactName": "AuditSTI-installateur-${version}.exe",
+      "artifactName": "AuditSTI-installateur.exe",
       "uninstallDisplayName": "Audit STI (Zouaghi Mohamed)"
     }
   },
