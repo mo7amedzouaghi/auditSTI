@@ -2,6 +2,7 @@ name: Build Audit STI
 on:
   push:
     branches: [main]
+    paths-ignore: ["index.html", "LISEZMOI.md"]
     tags: ["v*"]
   workflow_dispatch:
 jobs:
