@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>Audit STI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bandeau no-print">
+  <div class="marque"><span class="logo">STI&nbsp;&lt;/&gt;</span><div><b>Audit STI</b><small>Conformité du code à l'annexe officielle · HTML · CSS · JS · PHP · BD</small></div></div>
+  <div class="actions"><span id="infoAnnexe" class="info-annexe"></span>
+    <button id="bPdf" class="primaire" disabled>⬇ Exporter en PDF</button>
+  </div>
+</header>
+
+<main>
+  <section class="carte no-print" id="parametres">
+    <div class="grille-param">
+      <label>Niveau audité
+        <select id="niveau"><option value="2">2ème année</option><option value="3" selected>3ème année</option><option value="4">4ème année (Bac)</option></select>
+      </label>
+      <label>Établissement<input id="etab" type="text" value="Lycée Oued Ellil"></label>
+      <label>Auditeur<input id="auditeur" type="text" value="M. Zouaghi Mohamed"></label>
+      <label>Objet de l'audit<input id="objet" type="text" placeholder="ex. TP5 – Consultation nationale"></label>
+    </div>
+    <div id="depot" class="depot">
+      <p><b>Déposer ici un dossier ou des fichiers</b> (.html .php .css .js .sql)</p>
+      <div class="boutons">
+        <button id="bDossier">📁 Choisir un dossier</button>
+        <button id="bFichiers">📄 Choisir des fichiers</button>
+        <button id="bRelancer" disabled>↻ Relancer l'audit</button>
+      </div>
+      <p class="aide" id="source">Aucun élément sélectionné.</p>
+    </div>
+  </section>
+
+  <section id="resultat"></section>
+</main>
+<footer class="pied"><span>Édité par <b>Zouaghi Mohamed</b>, professeur d'informatique — Lycée Oued Ellil</span></footer>
+<script src="data.js"></script>
+<script src="annexe-maj.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

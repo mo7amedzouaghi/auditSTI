@@ -1,0 +1,68 @@
+{
+  "name": "audit-sti",
+  "version": "1.1.0",
+  "description": "Audit STI — conformité du code à l'annexe officielle (hors annexe / niveau)",
+  "main": "main.js",
+  "author": {
+    "name": "Zouaghi Mohamed",
+    "email": "noreply@example.com"
+  },
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable --x64"
+  },
+  "build": {
+    "appId": "tn.oued-ellil.audit-sti",
+    "productName": "Audit STI",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*",
+      "package.json"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "AuditSTI-portable-${version}.exe"
+    },
+    "copyright": "Édité par Zouaghi Mohamed, professeur — Lycée Oued Ellil",
+    "directories": {
+      "buildResources": "build"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Audit STI",
+      "language": "1036",
+      "artifactName": "AuditSTI-installateur-${version}.exe",
+      "uninstallDisplayName": "Audit STI (Zouaghi Mohamed)"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mo7amedzouaghi/auditSTI.git"
+  }
+}

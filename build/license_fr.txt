@@ -1,0 +1,8 @@
+AUDIT STI
+Édité par Zouaghi Mohamed, professeur d'informatique — Lycée Oued Ellil (Tunisie)
+
+Outil d'audit de conformité du code (HTML, CSS, JavaScript, PHP, bases de données)
+à l'annexe officielle du programme STI : éléments hors annexe, éléments d'un autre niveau,
+alternatives conformes et export PDF.
+
+Logiciel gratuit à usage pédagogique, fourni tel quel.

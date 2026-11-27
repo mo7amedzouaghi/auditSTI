@@ -1,0 +1,10 @@
+AUDIT STI — outil portable (Windows)
+====================================
+Lancer : double-clic sur AuditSTI-portable.exe (aucune installation, utilisable depuis une clé USB, hors ligne).
+1. Choisir le niveau (2ème, 3ème, 4ème), renseigner établissement / auditeur / objet.
+2. Glisser un dossier ou des fichiers (.html .php .css .js .sql), ou utiliser les boutons.
+3. Le tableau liste : Fichier · lignes | Erreur à signaler | Alternative conforme / niveau.
+4. « Exporter en PDF » : fiche d'audit (référence, date, niveau, fichiers, auditeur) + tableau.
+
+Reconstruire depuis les sources : npm install puis npm run dist
+Données : app/data.js (annexe du dépôt guideSTI) — moteur : app/engine.js
