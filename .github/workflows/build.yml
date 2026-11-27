@@ -21,9 +21,15 @@ jobs:
           path: |
             dist/AuditSTI-installateur.exe
             dist/AuditSTI-portable.exe
+      - id: ver
+        shell: bash
+        run: echo "v=$(node -p \"require('./package.json').version\")" >> "$GITHUB_OUTPUT"
       - uses: softprops/action-gh-release@v2
-        if: startsWith(github.ref, 'refs/tags/')
         with:
+          tag_name: v${{ steps.ver.outputs.v }}
+          name: Audit STI ${{ steps.ver.outputs.v }}
+          target_commitish: ${{ github.sha }}
+          make_latest: true
           files: |
             dist/AuditSTI-installateur.exe
             dist/AuditSTI-portable.exe

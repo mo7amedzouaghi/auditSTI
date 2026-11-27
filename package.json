@@ -1,6 +1,6 @@
 {
   "name": "audit-sti",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Audit STI — conformité du code à l'annexe officielle (hors annexe / niveau)",
   "main": "main.js",
   "author": {
