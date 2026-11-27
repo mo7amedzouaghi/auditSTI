@@ -23,7 +23,9 @@ jobs:
             dist/AuditSTI-portable.exe
       - id: ver
         shell: bash
-        run: echo "v=$(node -p \"require('./package.json').version\")" >> "$GITHUB_OUTPUT"
+        run: |
+          VER=$(node -p "require('./package.json').version")
+          echo "v=$VER" >> "$GITHUB_OUTPUT"
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.ver.outputs.v }}
